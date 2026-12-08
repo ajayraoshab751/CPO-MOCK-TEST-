@@ -1,21 +1,12 @@
 {
-  "name": "cpo-mock-test",
-  "version": "1.0.0",
-  "description": "CPO Mock Portal",
-  "main": "server.js",
+  "name": "ssc-khapiter-mock-test",
+  "version": "2.0.0",
+  "private": true,
   "scripts": {
-    "start": "node server.js"
+    "build": "mkdir -p dist && cp -r *.html *.css *.js dist/ 2>/dev/null || true",
+    "start": "npx serve ."
   },
-  "dependencies": {
-    "cheerio": "^1.2.0",
-    "cors": "^2.8.6",
-    "express": "^4.22.2",
-    "mongoose": "^9.9.5",
-    "multer": "^2.3.0",
-    "pdf-parse": "^2.4.5"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
 }
